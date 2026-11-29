@@ -317,10 +317,10 @@ Selected Space & Physics projects:
 
 ## Repositories
 
-* [Astropy](https://github.com/astropy/astropy) ⭐ 5,438 | 🐛 1,372 | 🌐 Python | 📅 2026-11-27 - Repository for the Astropy core package.
-* [Celestia](https://github.com/CelestiaProject/Celestia) ⭐ 2,418 | 🐛 146 | 🌐 C++ | 📅 2026-11-25 - Real-time 3D visualization of space.
-* [Allsky Camera](https://github.com/thomasjacquin/allsky) ⭐ 1,648 | 🐛 48 | 🌐 HTML | 📅 2026-11-28 - A Raspberry Pi operated Wireless Allsky Camera.
-* [OpenSpace](https://github.com/OpenSpace/OpenSpace) ⭐ 1,323 | 🐛 737 | 🌐 C++ | 📅 2026-11-26 - An open source astrovisualization project.
+* [Astropy](https://github.com/astropy/astropy) ⭐ 5,438 | 🐛 1,373 | 🌐 Python | 📅 2026-11-27 - Repository for the Astropy core package.
+* [Celestia](https://github.com/CelestiaProject/Celestia) ⭐ 2,420 | 🐛 147 | 🌐 C++ | 📅 2026-11-28 - Real-time 3D visualization of space.
+* [Allsky Camera](https://github.com/thomasjacquin/allsky) ⭐ 1,648 | 🐛 50 | 🌐 HTML | 📅 2026-11-28 - A Raspberry Pi operated Wireless Allsky Camera.
+* [OpenSpace](https://github.com/OpenSpace/OpenSpace) ⭐ 1,323 | 🐛 739 | 🌐 C++ | 📅 2026-11-26 - An open source astrovisualization project.
 * [Mapping The Solar System](https://github.com/eleanorlutz/asteroids_atlas_of_space) ⭐ 1,313 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2022-11-12 - Code, data, and instructions for mapping orbits of asteroids in the solar system.
 * [Astronomy Picture of the Day (APOD) microservice](https://github.com/nasa/apod-api) ⭐ 1,102 | 🐛 23 | 🌐 Python | 📅 2026-10-06 - Astronomy Picture of the Day API service.
 * [SunPy](https://github.com/sunpy/sunpy) ⭐ 1,053 | 🐛 321 | 🌐 Python | 📅 2026-11-26 - Python for Solar Physics.
@@ -332,7 +332,7 @@ Selected Space & Physics projects:
 * [The Solar System](https://github.com/sanderblue/solar-system-threejs) ⭐ 412 | 🐛 14 | 🌐 JavaScript | 📅 2022-12-07 - The Solar System: Modeled to scale with Three.js.
 * [Astroberry Server](https://github.com/rkaczorek/astroberry-server) ⚠️ Archived - A ready to use system for Raspberry Pi for controlling all your astronomy equipment.
 * [astro-rust](https://github.com/saurvs/astro-rust) ⭐ 314 | 🐛 0 | 🌐 Rust | 📅 2026-11-27 - Astronomical algorithms in Rust.
-* [galpy](https://github.com/jobovy/galpy) ⭐ 286 | 🐛 9 | 🌐 Python | 📅 2026-11-28 - Galactic Dynamics in Python.
+* [galpy](https://github.com/jobovy/galpy) ⭐ 286 | 🐛 13 | 🌐 Python | 📅 2026-11-29 - Galactic Dynamics in Python.
 * [INDIGO](https://github.com/indigo-astronomy/indigo) ⭐ 207 | 🐛 40 | 🌐 C | 📅 2026-11-28 - A system of standards and frameworks for multiplatform and distributed astronomy software development designed to scale with your needs.
 * [Tensorflow Elliptical vs Sprial Galaxy Image Classifier](https://github.com/rhnvrm/galaxy-image-classifier-tensorflow) ⚠️ Archived - Classify whether an image is of a Spiral or an Elliptical Galaxy using Transfer Learning (Tensorflow).
 * [astronomia](https://github.com/commenthol/astronomia) ⭐ 183 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-08 - An astronomical library.
@@ -491,4 +491,4 @@ See [Code of Conduct](CODE-OF-CONDUCT.md).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
